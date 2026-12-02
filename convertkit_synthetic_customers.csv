@@ -1,0 +1,251 @@
+customer_id,creator_name,plan,mrr_usd,subscribers,tenure_months,logins_30d,broadcasts_sent_30d,subscriber_growth_pct_30d,support_tickets_30d,payment_failures_90d,days_since_last_login,churned_next_90d
+KC-1001,Ben's Mindful Monday,Creator,49,1463,12,7,3,1.4,3,0,14,0
+KC-1002,Lucy's Fitness Notes,Creator,62,3609,36,26,13,5.6,1,0,4,0
+KC-1003,Noah's Code Weekly,Creator,248,32228,47,1,2,1.1,3,0,2,1
+KC-1004,Finn's Craft Studio,Newsletter,0,3394,10,14,6,3.6,0,0,22,0
+KC-1005,Theo's Craft Studio,Creator,57,2726,59,9,4,-0.2,1,0,9,0
+KC-1006,Ivy's Garden Letter,Creator Pro,108,2202,55,17,8,3.6,0,0,2,0
+KC-1007,Iris's Travel Diary,Creator,67,4349,34,23,7,2.7,1,0,9,0
+KC-1008,Finn's Photo School,Creator,74,5424,11,16,7,6.0,3,0,1,0
+KC-1009,Maya's Film Club,Newsletter,0,6613,40,2,5,-4.4,5,0,5,1
+KC-1010,Noah's Plant Mom,Creator,69,4617,70,21,10,1.0,1,0,9,0
+KC-1011,Jade's Indie Dev,Creator,49,1468,44,5,1,-0.6,5,1,5,1
+KC-1012,Ruby's Running Log,Creator,129,13914,31,5,3,-2.2,5,2,14,0
+KC-1013,Jade's Chef Letters,Newsletter,0,7527,28,22,7,0.3,0,1,4,0
+KC-1014,Ivy's Yoga Daily,Newsletter,0,736,32,19,9,9.1,1,0,1,0
+KC-1015,Eli's Running Log,Newsletter,0,1495,13,14,6,1.5,5,0,19,0
+KC-1016,Ivy's Podcast Club,Creator Pro,275,14902,18,4,6,-1.7,2,0,6,1
+KC-1017,Lucy's Fitness Notes,Creator,58,2993,20,5,4,0.8,1,1,3,0
+KC-1018,Gus's Plant Mom,Creator Pro,127,3653,31,14,0,1.1,1,2,26,1
+KC-1019,Cora's Code Weekly,Creator Pro,95,1220,30,12,8,-0.1,3,1,16,1
+KC-1020,Remy's Film Club,Creator,97,8895,34,13,4,-2.5,4,0,67,1
+KC-1021,Sam's Chef Letters,Newsletter,0,701,26,10,6,0.3,1,0,20,0
+KC-1022,Max's Yoga Daily,Creator,60,3175,23,10,5,2.2,2,0,5,0
+KC-1023,Jude's Startup Notes,Creator,62,3591,43,28,12,5.9,1,0,0,0
+KC-1024,Lucy's Chef Letters,Creator Pro,107,2150,32,16,8,5.9,0,0,14,1
+KC-1025,Finn's Running Log,Creator,116,11777,72,1,1,3.1,1,0,10,0
+KC-1026,Ava's Travel Diary,Creator Pro,258,13576,67,6,4,-3.3,3,0,6,0
+KC-1027,Lena's Art Drops,Newsletter,0,1972,8,14,8,5.1,1,0,16,0
+KC-1028,Lucy's Code Weekly,Newsletter,0,964,70,21,4,3.1,1,0,1,0
+KC-1029,Ezra's Plant Mom,Creator,161,18760,24,20,8,4.6,2,0,2,0
+KC-1030,Ruby's Design Digest,Newsletter,0,1258,26,16,4,2.7,3,1,24,0
+KC-1031,Jade's Startup Notes,Newsletter,0,4707,49,14,11,9.0,1,0,0,0
+KC-1032,Ruby's Startup Notes,Creator Pro,330,19028,56,12,2,1.2,1,0,25,0
+KC-1033,Nina's Photo School,Creator Pro,177,7436,12,15,10,4.1,0,0,2,0
+KC-1034,Ava's Book Nook,Creator,58,2974,31,10,3,1.6,0,0,7,0
+KC-1035,Finn's Photo School,Newsletter,0,3739,71,11,9,2.8,2,1,1,1
+KC-1036,Sam's Travel Diary,Newsletter,0,4061,25,12,8,1.3,3,1,0,1
+KC-1037,Zoe's Travel Diary,Creator,79,6216,7,4,6,-1.5,4,0,23,1
+KC-1038,Tess's Garden Letter,Creator Pro,115,2752,49,7,6,6.3,0,0,10,0
+KC-1039,Lucy's Film Club,Creator Pro,128,3744,61,21,11,5.9,0,0,2,0
+KC-1040,Ruby's Chef Letters,Creator,123,12897,40,14,7,8.4,0,0,1,0
+KC-1041,Gus's Podcast Club,Creator,60,3168,3,26,9,5.9,1,0,1,0
+KC-1042,Mia's Indie Dev,Newsletter,0,3500,14,18,6,3.1,0,0,8,0
+KC-1043,Noah's Bakes,Creator,58,2966,64,13,6,6.0,2,0,2,0
+KC-1044,Ezra's Art Drops,Creator Pro,188,8274,15,7,4,1.7,1,0,11,1
+KC-1045,Sam's Film Club,Creator Pro,115,2746,9,11,9,-2.9,3,0,15,0
+KC-1046,Leo's Yoga Daily,Creator,202,25153,49,12,7,5.2,3,0,1,0
+KC-1047,Gus's Running Log,Creator,179,21594,64,9,3,1.7,2,1,34,1
+KC-1048,Max's Book Nook,Newsletter,0,4409,69,18,10,5.2,0,0,0,0
+KC-1049,Eli's Photo School,Creator Pro,250,13005,6,5,3,-3.0,4,0,12,0
+KC-1050,Theo's Film Club,Newsletter,0,3209,33,9,7,5.4,1,0,5,1
+KC-1051,Gus's Startup Notes,Newsletter,0,2218,38,18,5,0.8,2,0,18,0
+KC-1052,Ava's Book Nook,Creator,84,6995,18,0,0,-2.3,2,0,18,0
+KC-1053,Noah's Running Log,Creator,61,3417,35,19,7,6.3,0,0,4,0
+KC-1054,Finn's Yoga Daily,Creator Pro,735,49823,34,10,6,5.3,1,0,0,0
+KC-1055,Theo's Mindful Monday,Creator Pro,134,4191,18,20,9,6.7,1,0,2,0
+KC-1056,Finn's Design Digest,Creator,80,6263,36,17,6,-3.3,3,0,1,0
+KC-1057,Omar's Travel Diary,Newsletter,0,1096,17,21,8,7.9,0,0,4,0
+KC-1058,Cora's Garden Letter,Creator,71,4939,17,26,9,5.8,2,0,0,0
+KC-1059,Jade's Code Weekly,Creator,61,3411,6,12,2,1.7,1,0,0,0
+KC-1060,Noah's Mindful Monday,Creator,50,1694,71,17,6,3.2,0,0,2,0
+KC-1061,Ava's Indie Dev,Creator,51,1803,13,10,7,1.4,5,0,7,1
+KC-1062,Ivy's Art Drops,Creator,87,7346,55,11,0,2.5,3,0,17,1
+KC-1063,Nina's Design Digest,Newsletter,0,1031,72,17,5,1.1,2,1,19,1
+KC-1064,Leo's Indie Dev,Newsletter,0,9106,48,12,8,6.0,1,0,1,0
+KC-1065,Omar's Travel Diary,Newsletter,0,3968,63,11,6,4.3,5,1,2,0
+KC-1066,Gus's Indie Dev,Creator,57,2781,30,11,9,5.7,0,0,0,1
+KC-1067,Lena's Book Nook,Creator Pro,194,8727,59,22,4,9.0,2,0,3,0
+KC-1068,Zoe's Indie Dev,Creator,43,574,45,1,7,-1.5,2,1,6,1
+KC-1069,Leo's Design Digest,Newsletter,0,5612,42,20,6,4.9,1,0,1,0
+KC-1070,Lucy's Film Club,Creator,54,2358,12,12,5,0.5,2,0,12,0
+KC-1071,Rhea's Photo School,Creator,54,2379,44,18,7,3.8,1,0,20,0
+KC-1072,Jade's Travel Diary,Creator,114,11537,43,23,10,5.6,0,0,2,0
+KC-1073,Ivy's Chef Letters,Creator,69,4669,11,7,6,1.6,0,0,25,0
+KC-1074,Lena's Travel Diary,Newsletter,0,4169,65,7,0,-0.2,3,0,28,1
+KC-1075,Remy's Money Minute,Newsletter,0,4323,57,5,3,1.5,1,0,40,0
+KC-1076,Remy's Chef Letters,Creator,63,3705,48,14,7,6.8,0,0,7,0
+KC-1077,Zoe's Travel Diary,Newsletter,0,402,31,18,9,5.8,2,0,3,0
+KC-1078,Owen's Book Nook,Newsletter,0,8280,11,20,8,8.2,3,0,2,0
+KC-1079,Cora's Design Digest,Newsletter,0,797,31,14,5,5.5,1,0,1,0
+KC-1080,Omar's Yoga Daily,Newsletter,0,2648,33,10,3,2.9,2,0,1,0
+KC-1081,Iris's Fitness Notes,Newsletter,0,1728,62,7,3,6.2,3,0,3,1
+KC-1082,Tess's Running Log,Creator,55,2471,37,17,12,8.1,0,0,1,0
+KC-1083,Ben's Running Log,Creator Pro,165,6557,24,17,9,9.6,1,0,2,0
+KC-1084,Mia's Design Digest,Creator,76,5616,5,18,8,2.3,0,0,0,0
+KC-1085,Iris's Startup Notes,Creator,107,10439,15,14,6,-3.6,2,1,14,0
+KC-1086,Sam's Book Nook,Newsletter,0,8637,57,16,4,7.7,2,0,17,0
+KC-1087,Sam's Code Weekly,Creator Pro,324,18593,64,23,8,1.8,2,0,3,0
+KC-1088,Zoe's Plant Mom,Creator Pro,257,13527,10,15,10,3.5,2,0,2,0
+KC-1089,Finn's Indie Dev,Creator,66,4188,67,20,4,2.9,3,0,1,0
+KC-1090,Sam's Art Drops,Creator,44,841,34,17,7,3.4,1,0,2,0
+KC-1091,Zoe's Design Digest,Newsletter,0,5426,60,20,11,3.5,2,0,6,0
+KC-1092,Remy's Book Nook,Creator,51,1804,21,13,0,0.5,1,1,72,1
+KC-1093,Remy's Podcast Club,Creator,48,1417,37,4,6,0.4,1,0,17,0
+KC-1094,Noah's Code Weekly,Creator,89,7650,10,14,9,0.1,0,0,4,0
+KC-1095,Tess's Book Nook,Creator,60,3157,67,6,6,-0.5,2,0,2,0
+KC-1096,Jude's Podcast Club,Creator,66,4117,43,9,1,-0.9,0,0,8,1
+KC-1097,Zoe's Plant Mom,Creator Pro,694,46695,49,17,8,8.6,2,1,0,0
+KC-1098,Ivy's Podcast Club,Creator,53,2175,42,25,9,2.0,2,0,2,0
+KC-1099,Lena's Code Weekly,Creator,53,2141,63,15,9,8.5,0,0,1,0
+KC-1100,Owen's Craft Studio,Creator Pro,134,4212,62,18,11,3.8,3,0,0,0
+KC-1101,Iris's Book Nook,Newsletter,0,5474,18,18,6,4.8,1,0,16,0
+KC-1102,Jude's Photo School,Creator,341,46482,5,9,3,0.7,2,0,106,1
+KC-1103,Iris's Photo School,Creator Pro,177,7461,21,17,5,4.8,1,0,1,0
+KC-1104,Ada's Film Club,Creator,76,5769,18,5,7,5.6,1,0,2,0
+KC-1105,Owen's Craft Studio,Newsletter,0,5283,65,17,2,1.2,0,0,38,0
+KC-1106,Gus's Film Club,Creator Pro,161,6236,28,12,2,-1.8,1,0,7,0
+KC-1107,Mia's Book Nook,Newsletter,0,904,63,14,6,2.1,1,0,7,1
+KC-1108,Zoe's Plant Mom,Creator,50,1676,9,20,9,12.3,0,0,1,0
+KC-1109,Mia's Design Digest,Creator,117,12035,1,15,1,-0.8,2,0,3,0
+KC-1110,Sam's Craft Studio,Newsletter,0,4639,7,9,5,-2.3,3,0,21,1
+KC-1111,Eli's Plant Mom,Creator Pro,227,11212,19,22,7,2.7,1,0,4,0
+KC-1112,Lucy's Running Log,Creator,48,1384,53,17,8,3.4,0,0,2,0
+KC-1113,Rhea's Fitness Notes,Creator Pro,1330,95000,11,24,6,8.1,2,0,1,0
+KC-1114,Gus's Craft Studio,Creator Pro,91,879,43,13,11,4.5,2,0,6,0
+KC-1115,Nina's Money Minute,Creator,83,6777,46,13,8,5.0,1,0,9,0
+KC-1116,Nina's Podcast Club,Creator,58,2969,54,13,8,3.4,3,0,5,0
+KC-1117,Jade's Indie Dev,Creator,64,3776,18,12,4,5.1,1,0,0,1
+KC-1118,Maya's Bakes,Creator Pro,342,19972,2,17,10,7.6,2,0,10,0
+KC-1119,Ezra's Design Digest,Creator,62,3500,56,21,4,6.0,1,0,1,0
+KC-1120,Kai's Yoga Daily,Newsletter,0,1893,5,13,6,0.1,2,2,2,1
+KC-1121,Ada's Craft Studio,Creator,66,4210,41,12,4,3.5,4,0,37,1
+KC-1122,Rhea's Code Weekly,Creator,178,21387,11,0,5,3.6,3,0,5,0
+KC-1123,Ava's Podcast Club,Creator Pro,121,3188,49,14,10,5.0,0,0,4,0
+KC-1124,Finn's Indie Dev,Newsletter,0,5959,35,19,9,2.2,1,0,0,0
+KC-1125,Kai's Podcast Club,Creator,46,1113,32,14,7,2.9,2,0,3,1
+KC-1126,Mia's Yoga Daily,Creator,64,3919,26,7,4,2.9,2,0,7,0
+KC-1127,Owen's Yoga Daily,Creator,148,16839,62,9,11,4.6,1,0,5,0
+KC-1128,Jade's Plant Mom,Creator,97,8999,71,13,4,1.1,2,0,33,1
+KC-1129,Lucy's Design Digest,Creator,51,1809,58,16,5,-0.5,3,0,11,0
+KC-1130,Finn's Film Club,Creator,125,13188,52,20,7,4.4,1,0,1,0
+KC-1131,Nina's Running Log,Creator,52,2021,4,7,5,2.1,2,0,16,1
+KC-1132,Owen's Chef Letters,Creator,66,4230,6,9,3,2.3,1,0,3,0
+KC-1133,Ben's Indie Dev,Newsletter,0,740,4,10,1,-1.3,2,2,3,1
+KC-1134,Rhea's Photo School,Creator,110,10921,63,13,8,2.3,0,0,1,0
+KC-1135,Jude's Mindful Monday,Creator Pro,216,10432,40,22,10,7.2,1,0,2,0
+KC-1136,Jude's Plant Mom,Creator,70,4751,46,14,4,1.6,3,0,14,0
+KC-1137,Theo's Mindful Monday,Creator,63,3626,59,12,7,1.9,1,0,1,0
+KC-1138,Lucy's Money Minute,Creator Pro,231,11528,31,15,9,0.6,0,0,4,0
+KC-1139,Lucy's Plant Mom,Creator Pro,341,19869,38,18,10,9.8,0,0,0,0
+KC-1140,Ben's Design Digest,Creator Pro,102,1738,35,12,5,7.4,2,0,3,0
+KC-1141,Sam's Yoga Daily,Creator,64,3850,46,25,7,1.2,2,0,1,0
+KC-1142,Max's Design Digest,Creator,125,13266,55,11,7,2.9,4,1,39,1
+KC-1143,Mia's Bakes,Newsletter,0,312,30,11,6,3.6,2,1,8,0
+KC-1144,Zoe's Travel Diary,Newsletter,0,1854,12,18,7,2.9,3,0,5,0
+KC-1145,Theo's Plant Mom,Newsletter,0,3136,53,11,5,4.1,4,0,1,0
+KC-1146,Leo's Craft Studio,Creator,51,1864,4,10,0,-1.9,4,0,28,1
+KC-1147,Lucy's Code Weekly,Creator,47,1218,61,23,6,5.1,1,0,0,1
+KC-1148,Max's Indie Dev,Creator,78,5990,20,19,10,3.9,0,0,2,0
+KC-1149,Tess's Podcast Club,Creator,42,506,23,13,6,-0.0,2,0,11,0
+KC-1150,Ivy's Garden Letter,Newsletter,0,4681,59,4,3,-0.2,2,1,31,0
+KC-1151,Ruby's Indie Dev,Newsletter,0,2475,5,10,7,5.0,0,0,2,0
+KC-1152,Iris's Book Nook,Creator,43,665,52,10,4,-1.9,5,0,16,1
+KC-1153,Max's Bakes,Creator,51,1803,26,13,4,3.1,1,0,0,0
+KC-1154,Remy's Design Digest,Creator Pro,709,47829,8,14,5,2.0,2,0,17,0
+KC-1155,Tess's Yoga Daily,Creator,104,10026,8,6,9,3.7,2,0,9,0
+KC-1156,Jade's Garden Letter,Creator,57,2750,22,5,5,2.1,3,0,9,0
+KC-1157,Maya's Code Weekly,Newsletter,0,4829,19,21,9,3.6,2,0,1,0
+KC-1158,Ezra's Indie Dev,Creator Pro,185,8038,29,22,10,2.0,2,0,3,0
+KC-1159,Theo's Money Minute,Newsletter,0,2207,60,28,10,2.1,1,0,1,0
+KC-1160,Cora's Craft Studio,Creator Pro,126,3543,64,3,5,1.6,3,1,4,0
+KC-1161,Theo's Film Club,Creator,55,2495,24,19,7,7.2,2,0,12,0
+KC-1162,Nina's Design Digest,Creator Pro,201,9229,29,11,7,2.1,2,0,0,0
+KC-1163,Lucy's Travel Diary,Creator Pro,505,32321,63,16,7,2.8,1,0,3,0
+KC-1164,Kai's Art Drops,Creator,43,637,10,2,7,-0.7,3,0,2,1
+KC-1165,Eli's Startup Notes,Creator,85,7118,17,17,8,3.5,0,0,6,0
+KC-1166,Remy's Yoga Daily,Creator,128,13723,10,16,13,6.1,3,1,7,0
+KC-1167,Max's Craft Studio,Creator,55,2482,22,12,2,-2.1,4,1,10,0
+KC-1168,Kai's Photo School,Newsletter,0,1533,12,0,8,2.1,2,0,22,0
+KC-1169,Iris's Garden Letter,Newsletter,0,1782,71,21,8,4.3,1,0,2,0
+KC-1170,Leo's Podcast Club,Newsletter,0,1190,63,13,4,-0.5,1,0,6,1
+KC-1171,Jade's Art Drops,Creator,42,427,53,17,5,-2.6,1,0,5,0
+KC-1172,Iris's Money Minute,Creator,54,2248,67,22,6,5.3,0,0,0,0
+KC-1173,Noah's Plant Mom,Newsletter,0,7975,42,16,4,2.6,2,0,8,0
+KC-1174,Rhea's Startup Notes,Newsletter,0,3122,45,6,1,-3.7,2,0,5,1
+KC-1175,Noah's Craft Studio,Creator,59,3130,35,22,9,7.5,0,0,1,0
+KC-1176,Cora's Code Weekly,Newsletter,0,9088,53,17,5,7.8,0,0,1,0
+KC-1177,Theo's Photo School,Newsletter,0,1198,16,10,4,-1.2,2,0,7,0
+KC-1178,Max's Photo School,Creator Pro,89,732,27,10,7,5.5,2,0,0,0
+KC-1179,Ezra's Design Digest,Creator,91,7928,60,13,9,1.1,0,2,42,0
+KC-1180,Remy's Fitness Notes,Creator,71,4923,42,19,7,3.4,0,0,1,0
+KC-1181,Tess's Craft Studio,Creator Pro,360,21315,38,12,8,1.5,2,0,8,1
+KC-1182,Nina's Indie Dev,Creator,78,6047,38,11,5,0.3,5,0,3,0
+KC-1183,Lena's Chef Letters,Newsletter,0,824,7,16,4,3.3,2,0,6,0
+KC-1184,Eli's Film Club,Newsletter,0,1211,11,10,7,5.2,3,2,2,0
+KC-1185,Iris's Bakes,Creator,63,3759,62,5,3,-0.3,4,2,8,1
+KC-1186,Remy's Travel Diary,Creator,73,5220,40,23,12,5.3,1,0,2,0
+KC-1187,Max's Podcast Club,Creator,108,10584,17,14,7,1.8,1,0,10,0
+KC-1188,Ivy's Chef Letters,Creator,81,6426,16,9,5,4.8,3,0,3,0
+KC-1189,Finn's Art Drops,Newsletter,0,2948,26,15,7,9.3,0,0,1,0
+KC-1190,Ruby's Running Log,Creator Pro,232,11608,12,7,2,-1.6,0,0,12,0
+KC-1191,Tess's Indie Dev,Newsletter,0,5710,6,22,9,4.6,0,0,7,0
+KC-1192,Eli's Garden Letter,Creator,59,3059,62,9,0,-0.3,2,0,1,0
+KC-1193,Mia's Fitness Notes,Creator,92,8173,4,22,5,3.7,0,0,3,0
+KC-1194,Max's Code Weekly,Newsletter,0,8077,44,13,8,3.5,0,0,2,0
+KC-1195,Mia's Running Log,Newsletter,0,2911,42,19,13,6.7,1,0,2,0
+KC-1196,Remy's Chef Letters,Creator Pro,129,3794,14,12,6,-1.9,1,0,25,0
+KC-1197,Owen's Bakes,Creator,80,6241,43,1,2,-4.3,3,0,2,0
+KC-1198,Nina's Garden Letter,Creator,52,2055,14,6,4,2.6,4,0,35,1
+KC-1199,Zoe's Garden Letter,Creator,74,5448,56,13,3,-4.2,2,0,10,0
+KC-1200,Finn's Money Minute,Creator,137,15114,53,8,4,-1.6,1,0,2,0
+KC-1201,Finn's Book Nook,Newsletter,0,3197,15,9,1,-4.7,1,0,16,0
+KC-1202,Mia's Garden Letter,Creator Pro,156,5875,37,11,4,5.9,3,0,8,0
+KC-1203,Leo's Bakes,Creator,88,7469,37,12,5,0.1,3,0,11,0
+KC-1204,Eli's Chef Letters,Creator,110,10929,70,7,2,-0.7,2,0,73,1
+KC-1205,Ada's Mindful Monday,Newsletter,0,912,6,13,7,7.2,3,0,11,0
+KC-1206,Omar's Startup Notes,Creator,89,7653,54,14,8,2.2,3,0,1,0
+KC-1207,Mia's Art Drops,Creator,81,6441,15,8,7,0.9,4,0,4,0
+KC-1208,Iris's Mindful Monday,Newsletter,0,5226,69,13,8,6.0,2,0,3,0
+KC-1209,Lena's Running Log,Creator Pro,130,3844,5,20,9,6.2,0,0,1,0
+KC-1210,Omar's Running Log,Creator,63,3622,6,13,5,3.8,1,0,3,1
+KC-1211,Finn's Indie Dev,Creator,52,2038,48,15,6,4.2,1,1,5,0
+KC-1212,Mia's Mindful Monday,Creator,56,2669,33,20,10,7.1,0,0,7,0
+KC-1213,Ada's Film Club,Newsletter,0,3476,37,1,0,-1.4,4,0,6,0
+KC-1214,Max's Startup Notes,Creator,55,2450,18,10,3,-1.1,2,0,7,1
+KC-1215,Remy's Mindful Monday,Newsletter,0,346,65,8,3,-1.4,1,0,0,0
+KC-1216,Ivy's Photo School,Creator,90,7863,60,5,3,-0.8,3,0,62,0
+KC-1217,Theo's Code Weekly,Creator,53,2078,6,12,7,3.5,3,2,3,0
+KC-1218,Ruby's Code Weekly,Creator,63,3738,34,6,3,-0.7,3,0,28,1
+KC-1219,Theo's Startup Notes,Creator Pro,122,3228,1,11,6,2.9,2,0,2,1
+KC-1220,Cora's Fitness Notes,Creator,51,1871,27,12,6,3.0,1,0,3,0
+KC-1221,Zoe's Film Club,Creator Pro,124,3449,37,13,4,-0.9,1,0,3,0
+KC-1222,Zoe's Startup Notes,Creator Pro,100,1566,9,14,8,4.0,2,0,5,0
+KC-1223,Kai's Design Digest,Newsletter,0,2215,62,1,0,-1.3,3,0,24,1
+KC-1224,Ruby's Money Minute,Creator Pro,228,11320,13,9,6,2.4,0,1,9,0
+KC-1225,Finn's Mindful Monday,Newsletter,0,2624,33,18,11,2.1,0,0,1,0
+KC-1226,Lena's Yoga Daily,Creator,56,2565,18,17,4,2.5,0,0,1,0
+KC-1227,Gus's Code Weekly,Creator Pro,232,11592,19,0,3,0.0,4,0,22,0
+KC-1228,Ben's Craft Studio,Creator,68,4502,57,17,4,3.3,2,0,21,0
+KC-1229,Sam's Mindful Monday,Creator,79,6122,52,18,11,3.5,0,0,0,0
+KC-1230,Finn's Film Club,Creator Pro,115,2761,53,4,4,-1.9,2,1,11,1
+KC-1231,Ben's Craft Studio,Newsletter,0,2117,59,22,5,1.9,1,0,8,0
+KC-1232,Ruby's Photo School,Creator Pro,150,5382,52,14,4,9.7,2,0,2,0
+KC-1233,Maya's Mindful Monday,Creator Pro,166,6621,32,21,7,5.8,0,0,8,0
+KC-1234,Cora's Design Digest,Creator Pro,284,15591,66,14,8,2.8,1,0,4,0
+KC-1235,Theo's Photo School,Creator,76,5702,13,19,12,6.4,2,0,1,0
+KC-1236,Iris's Travel Diary,Creator,45,903,17,22,7,5.3,0,0,4,0
+KC-1237,Eli's Fitness Notes,Creator Pro,255,13344,67,5,3,-1.8,3,0,1,1
+KC-1238,Ada's Mindful Monday,Newsletter,0,300,72,14,5,3.0,2,0,33,0
+KC-1239,Rhea's Film Club,Newsletter,0,4774,49,8,4,6.7,1,0,25,0
+KC-1240,Zoe's Craft Studio,Creator,57,2830,57,16,2,2.8,0,0,1,0
+KC-1241,Ivy's Design Digest,Creator,134,14688,50,7,5,-0.8,4,1,30,1
+KC-1242,Theo's Plant Mom,Creator Pro,131,3963,56,11,7,3.3,2,0,7,0
+KC-1243,Ben's Code Weekly,Newsletter,0,1549,38,11,6,3.1,1,0,2,0
+KC-1244,Max's Running Log,Creator Pro,134,4152,35,8,8,1.9,1,0,3,1
+KC-1245,Lucy's Art Drops,Creator,49,1583,35,14,7,2.7,2,2,3,1
+KC-1246,Tess's Fitness Notes,Creator Pro,146,5070,33,15,2,5.2,3,0,13,0
+KC-1247,Theo's Fitness Notes,Newsletter,0,3644,42,20,10,4.2,0,0,3,0
+KC-1248,Omar's Indie Dev,Creator Pro,132,4059,16,17,10,8.7,0,0,3,0
+KC-1249,Mia's Money Minute,Newsletter,0,2439,69,15,5,3.8,5,0,9,0
+KC-1250,Gus's Mindful Monday,Newsletter,0,1230,70,7,2,0.7,4,0,5,0
